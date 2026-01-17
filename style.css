@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+.todos-bg-container {
+    background-color: #f9fbfe;
+    min-height: 100vh;
+    font-family: "Roboto";
+    padding: 20px;
+}
+
+.todos-heading {
+    font-size: 46px;
+    font-weight: 500;
+}
+
+.create-task-heading {
+    font-size: 32px;
+    margin-top: 20px;
+}
+
+.create-task-heading-subpart {
+    font-weight: bold;
+}
+
+.todo-user-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.add-todo-button {
+    background-color: #4c63b6;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.todo-items-heading {
+    font-size: 32px;
+    margin-top: 20px;
+}
+
+.todo-items-heading-subpart {
+    font-weight: bold;
+}
+
+.todo-item-container {
+    display: flex;
+    align-items: center;
+    background-color: #e6f6ff;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.checkbox-input {
+    margin-right: 10px;
+}
+
+.label-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.todo-item-label {
+    font-size: 16px;
+}
+
+.delete-icon {
+    color: #ff0b37;
+    cursor: pointer;
+}
